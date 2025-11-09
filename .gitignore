@@ -1,0 +1,26 @@
+# ==== ESP-IDF / CMake build artifacts ====
+/build/
+build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# ==== Binaries / maps ====
+*.bin
+*.elf
+*.map
+
+# ==== Logs / temporales ====
+*.log
+*.tmp
+*.swp
+*.swo
+
+# ==== Sistema / editor ====
+.DS_Store
+.vscode/
+.idea/
+
+# ==== ESP-IDF configs de respaldo ====
+sdkconfig.old
